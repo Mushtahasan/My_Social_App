@@ -11,7 +11,7 @@ const NavBar=({onLogout})=> {
     const token = localStorage.getItem('token');
     try{
       
-    await fetch('http://localhost:3000/api/auth/logout', {
+    await fetch('https://my-social-app-backend-p30s.onrender.com/api/auth/logout', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
