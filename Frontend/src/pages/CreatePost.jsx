@@ -11,7 +11,7 @@ function CreatePost() {
         const token = localStorage.getItem('token');
 
         try {
-            const response = await axios.post("http://localhost:3000/api/create-post", formData, {
+            const response = await axios.post("https://my-social-app-backend-p30s.onrender.com/api/create-post", formData, {
               headers: {
                 'Content-Type': 'multipart/form-data',
                 'Authorization': `Bearer ${token}` // Include the token in the Authorization header
