@@ -18,7 +18,7 @@ export default function Login({ onAuthSuccess, switchToRegister }) {
 
     try {
       console.log("2. Sending fetch request to backend...");
-      const res = await fetch(""https://my-social-app-backend-p30s.onrender.com/api/auth/login", {
+      const res = await fetch("https://my-social-app-backend-p30s.onrender.com/api/auth/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),
