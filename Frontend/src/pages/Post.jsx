@@ -12,7 +12,7 @@ function Post({user, token, onLogout}) {
             try {
                 const currentToken = localStorage.getItem('token');
 
-                const response = await axios.get("http://localhost:3000/api/posts", {
+                const response = await axios.get("https://my-social-app-backend-p30s.onrender.com/api/posts", {
                     headers: {
                         'Authorization': `Bearer ${currentToken}` // Send token so req.user.id works
                     }
