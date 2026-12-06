@@ -6,7 +6,7 @@ function PostCard({image,description,postId,onDelete}) {
     try {
       const token = localStorage.getItem('token');
 
-      const response = await fetch(`http://localhost:3000/api/delete-post/${postId}`, {
+      const response = await fetch(`https://my-social-app-backend-p30s.onrender.com/api/delete-post/${postId}`, {
         method: 'DELETE',
         headers: {
           'Content-Type': 'application/json',
