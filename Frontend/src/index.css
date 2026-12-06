@@ -1,0 +1,367 @@
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      padding: 20px;
+    }
+.navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  border-radius: 16px;
+}
+
+.navbar-brand h2 {
+  padding-left: 1rem;
+  font-size: 1.25rem;
+  color: #1e293b;
+  margin: 0;
+}
+
+.navbar-links {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+  margin-top:5px;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #64748b;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+  color: #6366f1;
+}
+.navbar-links .create-btn {
+  background-color: #6366f1;
+  color: #ffffff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.navbar-links .create-btn:hover {
+  background-color: #4f46e5;
+}
+.logout-btn {
+  background-color: transparent;
+  border: 1px solid #dc3545;
+  color: #dc3545;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+/* Auth Cards (Login & Register) */
+.auth-card {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.auth-card h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.auth-input, .file-input {
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.auth-input:focus {
+  border-color: #007bff;
+}
+
+.auth-btn {
+  padding: 10px;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.register-btn { background-color: #007bff; }
+.register-btn:hover { background-color: #0056b3; }
+
+.login-btn { background-color: #28a745; }
+.login-btn:hover { background-color: #218838; }
+
+.post-btn { background-color: #17a2b8; }
+.post-btn:hover { background-color: #138496; }
+
+.switch-text {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+  font-size: 14px;
+}
+
+.error-msg {
+  color: #dc3545;
+  font-size: 14px;
+  background: #f8d7da;
+  padding: 8px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+/* Posts & Feed Layout */
+.posts-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.posts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.logout-btn {
+  padding: 8px 14px;
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.logout-btn:hover { background-color: #c82333; }
+
+    /* 2. Card Container */
+    form {
+      background: #ffffff;
+      padding: 2.5rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    /* Form Title / Helper (Optional styling if added) */
+    form h2 {
+      color: #1e293b;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+
+    /* 3. Text Input Styling */
+    input[type="text"] {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      font-size: 0.95rem;
+      color: #334155;
+      background-color: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      outline: none;
+      transition: all 0.2s ease-in-out;
+    }
+
+    input[type="text"]:focus {
+      border-color: #6366f1;
+      background-color: #ffffff;
+      box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+    }
+
+    input[type="text"]::placeholder {
+      color: #94a3b8;
+    }
+
+    /* 4. File Input Custom Styling */
+    input[type="file"] {
+      width: 100%;
+      padding: 0.6rem;
+      font-size: 0.9rem;
+      color: #475569;
+      background-color: #f8fafc;
+      border: 1.5px dashed #cbd5e1;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+    }
+
+    input[type="file"]:hover {
+      border-color: #6366f1;
+      background-color: #f1f5f9;
+    }
+
+    /* Styling the file input's upload button */
+    input[type="file"]::file-selector-button {
+      padding: 0.5rem 1rem;
+      margin-right: 1rem;
+      background-color: #e0e7ff;
+      color: #4338ca;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    input[type="file"]::file-selector-button:hover {
+      background-color: #c7d2fe;
+    }
+
+    /* 5. Submit Button Styling */
+    button[type="submit"] {
+      width: 100%;
+      padding: 0.85rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+      background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+      transition: all 0.2s ease-in-out;
+    }
+
+    button[type="submit"]:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.4);
+    }
+
+    button[type="submit"]:active {
+      transform: translateY(0);
+      box-shadow: 0 2px 8px rgba(79, 70, 229, 0.3);
+    }
+
+    /* 1. Container centering */
+.post-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+ 
+  align-items: center;
+  background-color: #f1f5f9;
+  padding: 20px;
+}
+
+/* 2. Card Styling */
+.post-card {
+  background: #ffffff;
+  margin-bottom: 10px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08), 0 4px 6px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12), 0 6px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* 3. Image Wrapper & Image */
+.post-image-wrapper {
+  width: 100%;
+  max-height: 450px;
+  overflow: hidden;
+  background-color: #0f172a;
+}
+
+.post-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.post-card:hover .post-image-wrapper img {
+  transform: scale(1.03);
+}
+
+/* 4. Caption / Content Area */
+.post-content {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+}
+
+.post-content p {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.95rem;
+  color: #334155;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.delete-icon {
+  font-size: 1.50rem;
+  color: #ef4444;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.delete-icon:hover {
+  color: #dc2626;
+}
